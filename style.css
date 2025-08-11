@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Background animations */
+.home-bg {
+  background: linear-gradient(-45deg, #74ebd5, #acb6e5, #d9afd9, #97d9e1);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+.convert-bg {
+  background: linear-gradient(-45deg, #c2e9fb, #a1c4fd, #fbc2eb, #fcd4fc);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Fullscreen container */
+.home-fullscreen {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Glassmorphism container */
+.glass {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 60px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Home title with emoji in one line */
+h1.nowrap-title {
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #1e293b;
+  white-space: nowrap;        /* prevent line break */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+
+.emoji {
+  font-size: 50px;
+}
+
+.title-text {
+  font-size: 50px;
+}
+
+/* General heading */
+h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.start-btn, button {
+  padding: 14px 30px;
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.start-btn:hover, button:hover {
+  background: linear-gradient(to right, #2563eb, #0891b2);
+  transform: scale(1.05);
+}
+
+/* Back to home */
+.back-btn {
+  position: absolute;
+  bottom: 70px;
+  font-size: 14px;
+  padding: 8px 16px;
+  background-color: #94a3b8;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #64748b;
+}
+
+/* Inputs and dropdowns */
+input, select {
+  padding: 14px;
+  font-size: 18px;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #3b82f6;
+}
+
+.form-group {
+  margin: 20px 0;
+}
+
+/* Result output */
+.result {
+  margin-top: 30px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0f5132;
+  word-wrap: break-word;
+}
+
+/* Credit only on home page */
+.credit {
+  position: absolute;
+  bottom: 20px;
+  font-size: 14px;
+  font-style: italic;
+  color: #444;
+}
+
+/* Hide credit on convert page */
+.convert-bg .credit {
+  display: none;
+}
