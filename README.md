@@ -38,7 +38,7 @@ Currency Converter/ │── index.html        # Homepage │── convert.htm
 ![Homepage](https://via.placeholder.com/800x400?text=Homepage)
 
 *Converter Page*  
-![Converter Page](https://via.placeholder.com/800x400?text=Converter+Page)
+![Converter Page](images/converter.png)
 
 ---
 
