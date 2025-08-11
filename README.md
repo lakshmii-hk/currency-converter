@@ -32,15 +32,6 @@ Currency Converter/ │── index.html        # Homepage │── convert.htm
 
 ---
 
-## 📸 Screenshots
-
-*Homepage*  
-![Homepage](images/homepage.png)
-
-*Converter Page*  
-![Converter Page](images/converter.png)
-
----
 
 ## ⚙ Technologies Used
 
